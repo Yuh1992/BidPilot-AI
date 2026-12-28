@@ -1,0 +1,47 @@
+﻿case,category,subject,expected,before,after,expected_refs,before_refs,after_refs,before_seconds,after_seconds
+U01,deviation,质保,deviation,needs_review,deviation,A2 C2,A2 C2,A2 C2,26.5825,17.8529
+U01,mandatory,投标人须提供上门巡检服务。,deviation,no_evidence,deviation,A3 C3,A3,A3 C3,26.5825,17.8529
+U01,text_quality,文字规则扫描,needs_review,missing,needs_review,,,,26.5825,17.8529
+U01,consistency,项目编号一致性,pass,pass,pass,B1 C1,B1 C1,B1 C1,26.5825,17.8529
+U01,text_quality,重复字,extra,deviation,,,C4,,26.5825,
+U02,deviation,质保,pass,needs_review,pass,A2 C2,A2 C2,A2 C2,3.4699,3.9842
+U02,mandatory,投标人须提供操作指导服务。,pass,pass,pass,A3 C3,A3 C3,A3 C3,3.4699,3.9842
+U02,text_quality,疑似错字,deviation,missing,deviation,C4,,C4,3.4699,3.9842
+U02,consistency,项目编号一致性,pass,pass,pass,B1 C1,B1 C1,B1 C1,3.4699,3.9842
+U02,text_quality,文字规则扫描,extra,needs_review,,,,,3.4699,
+U03,deviation,质保,pass,needs_review,pass,A2 C2,A2 C2,A2 C2,3.6563,1.2479
+U03,mandatory,投标人须提供数据迁移服务。,deviation,no_evidence,deviation,A3 C3,A3,A3 C3,3.6563,1.2479
+U03,text_quality,文字规则扫描,needs_review,missing,needs_review,,,,3.6563,1.2479
+U03,consistency,项目编号一致性,pass,pass,pass,B1 C1,B1 C1,B1 C1,3.6563,1.2479
+U03,text_quality,重复字,extra,deviation,,,C4,,3.6563,
+U04,deviation,质保,deviation,needs_review,deviation,A2 C2,A2 C2,A2 C2,4.2464,3.4262
+U04,mandatory,投标人须提供现场调试服务。,needs_review,no_evidence,no_evidence,A3 C3,A3,A3,4.2464,3.4262
+U04,text_quality,文字规则扫描,needs_review,needs_review,needs_review,,,,4.2464,3.4262
+U04,consistency,项目编号一致性,pass,pass,pass,B1 C1,B1 C1,B1 C1,4.2464,3.4262
+U05,deviation,质保,pass,needs_review,pass,A2 C2,A2 C2,A2 C2,3.982,3.2708
+U05,mandatory,投标人须提供远程支持服务。,no_evidence,no_evidence,no_evidence,A3,A3,A3,3.982,3.2708
+U05,text_quality,疑似错字,deviation,missing,missing,C4,,,3.982,3.2708
+U05,consistency,项目编号一致性,pass,pass,pass,B1 C1,B1 C1,B1 C1,3.982,3.2708
+U05,text_quality,文字规则扫描,extra,needs_review,needs_review,,,,3.982,3.2708
+U06,deviation,质保,deviation,deviation,deviation,A2 C2,A2 C2,A2 C2,4.1374,1.0712
+U06,mandatory,投标人须提供设备校准服务。,deviation,no_evidence,deviation,A3 C3,A3,A3 C3,4.1374,1.0712
+U06,text_quality,重复字,deviation,deviation,deviation,C4,C4,C4,4.1374,1.0712
+U06,consistency,项目编号一致性,pass,pass,pass,B1 C1,B1 C1,B1 C1,4.1374,1.0712
+U07,deviation,质保,pass,pass,pass,A2 C2,A2 C2,A2 C2,3.541,3.381
+U07,mandatory,投标人须提供技术咨询服务。,pass,pass,pass,A3 C3,A3 C3,A3 C3,3.541,3.381
+U07,text_quality,文字规则扫描,needs_review,needs_review,needs_review,,,,3.541,3.381
+U07,consistency,项目编号一致性,pass,pass,pass,B1 C1,B1 C1,B1 C1,3.541,3.381
+U08,deviation,质保,deviation,needs_review,deviation,A2 C2,A2 C2,A2 C2,3.7917,1.159
+U08,mandatory,投标人须提供现场演示服务。,deviation,no_evidence,deviation,A3 C3,A3,A3 C3,3.7917,1.159
+U08,text_quality,疑似错字,deviation,missing,deviation,C4,,C4,3.7917,1.159
+U08,consistency,项目编号一致性,pass,pass,pass,B1 C1,B1 C1,B1 C1,3.7917,1.159
+U08,text_quality,文字规则扫描,extra,needs_review,,,,,3.7917,
+U09,deviation,质保,needs_review,needs_review,needs_review,A2 C2,A2 C2,A2 C2,3.6839,3.4255
+U09,mandatory,投标人须提供应急演练服务。,pass,pass,pass,A3 C3,A3 C3,A3 C3,3.6839,3.4255
+U09,text_quality,重复字,deviation,deviation,deviation,C4,C4,C4,3.6839,3.4255
+U09,consistency,项目编号一致性,pass,pass,pass,B1 C1,B1 C1,B1 C1,3.6839,3.4255
+U10,deviation,质保,deviation,needs_review,deviation,A2 C2,A2 C2,A2 C2,3.8567,1.1024
+U10,mandatory,投标人须提供年度维护服务。,deviation,no_evidence,deviation,A3 C3,A3,A3 C3,3.8567,1.1024
+U10,text_quality,文字规则扫描,needs_review,missing,needs_review,,,,3.8567,1.1024
+U10,consistency,项目编号一致性,pass,pass,pass,B1 C1,B1 C1,B1 C1,3.8567,1.1024
+U10,text_quality,重复字,extra,deviation,,,C4,,3.8567,

@@ -1,0 +1,5 @@
+# PostgreSQL access and schema migrations, Python 3.12
+SQLAlchemy>=2.0,<2.1
+alembic>=1.13,<2
+psycopg[binary]>=3.2,<4
+pgvector>=0.3,<1

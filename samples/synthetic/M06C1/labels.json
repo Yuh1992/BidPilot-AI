@@ -1,0 +1,361 @@
+{
+  "U01": [
+    {
+      "category": "deviation",
+      "subject": "质保",
+      "expected": "deviation",
+      "refs": [
+        "A2",
+        "C2"
+      ]
+    },
+    {
+      "category": "mandatory",
+      "subject": "投标人须提供上门巡检服务。",
+      "expected": "deviation",
+      "refs": [
+        "A3",
+        "C3"
+      ]
+    },
+    {
+      "category": "text_quality",
+      "subject": "文字规则扫描",
+      "expected": "needs_review",
+      "refs": []
+    },
+    {
+      "category": "consistency",
+      "subject": "项目编号一致性",
+      "expected": "pass",
+      "refs": [
+        "B1",
+        "C1"
+      ]
+    }
+  ],
+  "U02": [
+    {
+      "category": "deviation",
+      "subject": "质保",
+      "expected": "pass",
+      "refs": [
+        "A2",
+        "C2"
+      ]
+    },
+    {
+      "category": "mandatory",
+      "subject": "投标人须提供操作指导服务。",
+      "expected": "pass",
+      "refs": [
+        "A3",
+        "C3"
+      ]
+    },
+    {
+      "category": "text_quality",
+      "subject": "疑似错字",
+      "expected": "deviation",
+      "refs": [
+        "C4"
+      ]
+    },
+    {
+      "category": "consistency",
+      "subject": "项目编号一致性",
+      "expected": "pass",
+      "refs": [
+        "B1",
+        "C1"
+      ]
+    }
+  ],
+  "U03": [
+    {
+      "category": "deviation",
+      "subject": "质保",
+      "expected": "pass",
+      "refs": [
+        "A2",
+        "C2"
+      ]
+    },
+    {
+      "category": "mandatory",
+      "subject": "投标人须提供数据迁移服务。",
+      "expected": "deviation",
+      "refs": [
+        "A3",
+        "C3"
+      ]
+    },
+    {
+      "category": "text_quality",
+      "subject": "文字规则扫描",
+      "expected": "needs_review",
+      "refs": []
+    },
+    {
+      "category": "consistency",
+      "subject": "项目编号一致性",
+      "expected": "pass",
+      "refs": [
+        "B1",
+        "C1"
+      ]
+    }
+  ],
+  "U04": [
+    {
+      "category": "deviation",
+      "subject": "质保",
+      "expected": "deviation",
+      "refs": [
+        "A2",
+        "C2"
+      ]
+    },
+    {
+      "category": "mandatory",
+      "subject": "投标人须提供现场调试服务。",
+      "expected": "needs_review",
+      "refs": [
+        "A3",
+        "C3"
+      ]
+    },
+    {
+      "category": "text_quality",
+      "subject": "文字规则扫描",
+      "expected": "needs_review",
+      "refs": []
+    },
+    {
+      "category": "consistency",
+      "subject": "项目编号一致性",
+      "expected": "pass",
+      "refs": [
+        "B1",
+        "C1"
+      ]
+    }
+  ],
+  "U05": [
+    {
+      "category": "deviation",
+      "subject": "质保",
+      "expected": "pass",
+      "refs": [
+        "A2",
+        "C2"
+      ]
+    },
+    {
+      "category": "mandatory",
+      "subject": "投标人须提供远程支持服务。",
+      "expected": "no_evidence",
+      "refs": [
+        "A3"
+      ]
+    },
+    {
+      "category": "text_quality",
+      "subject": "疑似错字",
+      "expected": "deviation",
+      "refs": [
+        "C4"
+      ]
+    },
+    {
+      "category": "consistency",
+      "subject": "项目编号一致性",
+      "expected": "pass",
+      "refs": [
+        "B1",
+        "C1"
+      ]
+    }
+  ],
+  "U06": [
+    {
+      "category": "deviation",
+      "subject": "质保",
+      "expected": "deviation",
+      "refs": [
+        "A2",
+        "C2"
+      ]
+    },
+    {
+      "category": "mandatory",
+      "subject": "投标人须提供设备校准服务。",
+      "expected": "deviation",
+      "refs": [
+        "A3",
+        "C3"
+      ]
+    },
+    {
+      "category": "text_quality",
+      "subject": "重复字",
+      "expected": "deviation",
+      "refs": [
+        "C4"
+      ]
+    },
+    {
+      "category": "consistency",
+      "subject": "项目编号一致性",
+      "expected": "pass",
+      "refs": [
+        "B1",
+        "C1"
+      ]
+    }
+  ],
+  "U07": [
+    {
+      "category": "deviation",
+      "subject": "质保",
+      "expected": "pass",
+      "refs": [
+        "A2",
+        "C2"
+      ]
+    },
+    {
+      "category": "mandatory",
+      "subject": "投标人须提供技术咨询服务。",
+      "expected": "pass",
+      "refs": [
+        "A3",
+        "C3"
+      ]
+    },
+    {
+      "category": "text_quality",
+      "subject": "文字规则扫描",
+      "expected": "needs_review",
+      "refs": []
+    },
+    {
+      "category": "consistency",
+      "subject": "项目编号一致性",
+      "expected": "pass",
+      "refs": [
+        "B1",
+        "C1"
+      ]
+    }
+  ],
+  "U08": [
+    {
+      "category": "deviation",
+      "subject": "质保",
+      "expected": "deviation",
+      "refs": [
+        "A2",
+        "C2"
+      ]
+    },
+    {
+      "category": "mandatory",
+      "subject": "投标人须提供现场演示服务。",
+      "expected": "deviation",
+      "refs": [
+        "A3",
+        "C3"
+      ]
+    },
+    {
+      "category": "text_quality",
+      "subject": "疑似错字",
+      "expected": "deviation",
+      "refs": [
+        "C4"
+      ]
+    },
+    {
+      "category": "consistency",
+      "subject": "项目编号一致性",
+      "expected": "pass",
+      "refs": [
+        "B1",
+        "C1"
+      ]
+    }
+  ],
+  "U09": [
+    {
+      "category": "deviation",
+      "subject": "质保",
+      "expected": "needs_review",
+      "refs": [
+        "A2",
+        "C2"
+      ]
+    },
+    {
+      "category": "mandatory",
+      "subject": "投标人须提供应急演练服务。",
+      "expected": "pass",
+      "refs": [
+        "A3",
+        "C3"
+      ]
+    },
+    {
+      "category": "text_quality",
+      "subject": "重复字",
+      "expected": "deviation",
+      "refs": [
+        "C4"
+      ]
+    },
+    {
+      "category": "consistency",
+      "subject": "项目编号一致性",
+      "expected": "pass",
+      "refs": [
+        "B1",
+        "C1"
+      ]
+    }
+  ],
+  "U10": [
+    {
+      "category": "deviation",
+      "subject": "质保",
+      "expected": "deviation",
+      "refs": [
+        "A2",
+        "C2"
+      ]
+    },
+    {
+      "category": "mandatory",
+      "subject": "投标人须提供年度维护服务。",
+      "expected": "deviation",
+      "refs": [
+        "A3",
+        "C3"
+      ]
+    },
+    {
+      "category": "text_quality",
+      "subject": "文字规则扫描",
+      "expected": "needs_review",
+      "refs": []
+    },
+    {
+      "category": "consistency",
+      "subject": "项目编号一致性",
+      "expected": "pass",
+      "refs": [
+        "B1",
+        "C1"
+      ]
+    }
+  ]
+}

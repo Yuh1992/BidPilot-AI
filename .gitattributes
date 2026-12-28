@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.jpg binary
+*.docx binary
+*.zip binary
+# Preserve exact bytes for experiment manifests and exported reports.
+*.csv -text
+docs/evaluation/** -text
+samples/synthetic/**/inputs.json -text
+samples/synthetic/**/labels.json -text
+backend/tests/eval_m06c.py -text
+backend/tests/score_m06c.py -text

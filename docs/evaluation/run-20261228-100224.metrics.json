@@ -1,0 +1,127 @@
+{
+  "predictions": "aa43deddcba09af081547e4f9eb9c9a281c5a1f6f7c4864e83af7ba39d671102",
+  "labels": "fd1d55f3c3c35b8f798de6c9ddd42ea243623f8bd5df4257d483b265c6d1ad95",
+  "scorer": "c389b5508e09e532fadf64cd6f86f332c420416a9ba6e7123561adbbe6e4e0ea",
+  "statuses": {
+    "completed": 10
+  },
+  "overall": {
+    "n": 40,
+    "correct": 38,
+    "accuracy": 0.95,
+    "extra": 1,
+    "tp": 14,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.93333,
+    "f1": 0.96552,
+    "fpr": 0.0,
+    "fnr": 0.06667,
+    "refs_correct": 33,
+    "refs_total": 35,
+    "gap_correct": 0,
+    "gap_total": 0
+  },
+  "by_category": {
+    "consistency": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "extra": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "fpr": 0.0,
+      "fnr": null,
+      "refs_correct": 10,
+      "refs_total": 10,
+      "gap_correct": 0,
+      "gap_total": 0
+    },
+    "deviation": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "extra": 0,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "refs_correct": 10,
+      "refs_total": 10,
+      "gap_correct": 0,
+      "gap_total": 0
+    },
+    "mandatory": {
+      "n": 10,
+      "correct": 9,
+      "accuracy": 0.9,
+      "extra": 0,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "refs_correct": 9,
+      "refs_total": 10,
+      "gap_correct": 0,
+      "gap_total": 0
+    },
+    "text_quality": {
+      "n": 10,
+      "correct": 9,
+      "accuracy": 0.9,
+      "extra": 1,
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.88889,
+      "fpr": 0.0,
+      "fnr": 0.2,
+      "refs_correct": 4,
+      "refs_total": 5,
+      "gap_correct": 0,
+      "gap_total": 0
+    }
+  },
+  "matrix": {
+    "deviation": {
+      "deviation": 14,
+      "missing": 1
+    },
+    "extra": {
+      "needs_review": 1
+    },
+    "needs_review": {
+      "needs_review": 6,
+      "no_evidence": 1
+    },
+    "no_evidence": {
+      "no_evidence": 1
+    },
+    "pass": {
+      "pass": 17
+    }
+  },
+  "verified": 62,
+  "citations": 62,
+  "timing": {
+    "n": 10,
+    "mean": 3.9921100000000003,
+    "median": 3.3259,
+    "p95": 17.8529
+  }
+}

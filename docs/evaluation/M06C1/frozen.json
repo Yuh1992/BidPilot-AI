@@ -1,0 +1,15 @@
+{
+  "docs/evaluation/run-20261228-094606.json": "9bc8ec75f29af2730050d6846a685b579884a1a8a118afa99a990e5cd675ab4c",
+  "docs/evaluation/run-20261228-094606.metrics.json": "4f368106a33707e79bb47eea1be54a5cfa18422096d7997f70463fcc1ba92dea",
+  "docs/evaluation/run-20261228-094747.json": "f98c33d38b65560445c0496e8db52415e6e40042df75c84b1cd8781607ef363c",
+  "docs/evaluation/run-20261228-094747.metrics.json": "aa48b3f8bc43c93ebc44c11fd1685df44aba5c00e823334a7688d20a69813ce3",
+  "docs/evaluation/run-20261228-094606.csv": "00f4d750f4c7351b797dce78987786a9e1eab352f6691d7de8a63c20c9d738b8",
+  "docs/evaluation/run-20261228-094747.csv": "00f4d750f4c7351b797dce78987786a9e1eab352f6691d7de8a63c20c9d738b8",
+  "docs/evaluation/README.md": "b2ba7db13ae10c6d6f928d053bed85ba55741e8d395790c14cd1c426f42d294c",
+  "samples/synthetic/M06C/inputs.json": "98bed27935954b5a83911a558dffb1aaf981e91875cb94fd10381da17860fe9c",
+  "samples/synthetic/M06C/labels.json": "236face35d0e0e9c620241a7f86676762a24f58328d2a87b338f5bb5fb455ee0",
+  "samples/synthetic/M06C1/inputs.json": "870515467b9b0eb52797845f8d1fa1864b6e094924d83f810d49c4fead50b073",
+  "samples/synthetic/M06C1/labels.json": "fd1d55f3c3c35b8f798de6c9ddd42ea243623f8bd5df4257d483b265c6d1ad95",
+  "backend/tests/eval_m06c.py": "6b7cde9c8ffef3250db7c617ce7b43179b612da2421324e27d6de6831c6e1aca",
+  "backend/tests/score_m06c.py": "c389b5508e09e532fadf64cd6f86f332c420416a9ba6e7123561adbbe6e4e0ea"
+}

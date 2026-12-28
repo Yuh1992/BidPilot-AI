@@ -1,0 +1,606 @@
+{
+  "V01": [
+    {
+      "category": "mandatory",
+      "subject": "交付",
+      "expected": "pass",
+      "refs": [
+        "A2",
+        "B2",
+        "C3"
+      ]
+    },
+    {
+      "category": "deviation",
+      "subject": "质保",
+      "expected": "pass",
+      "refs": [
+        "A3",
+        "C4"
+      ]
+    },
+    {
+      "category": "visibility",
+      "subject": "夜间值守",
+      "expected": "pass",
+      "refs": [
+        "A4",
+        "C5"
+      ]
+    },
+    {
+      "category": "top_score",
+      "subject": "合同业绩",
+      "expected": "pass",
+      "refs": [
+        "A5",
+        "B3",
+        "B4",
+        "B5"
+      ],
+      "gap": 0
+    },
+    {
+      "category": "consistency",
+      "subject": "交付期限一致性",
+      "expected": "pass",
+      "refs": [
+        "B2",
+        "C3"
+      ]
+    },
+    {
+      "category": "consistency",
+      "subject": "项目编号一致性",
+      "expected": "pass",
+      "refs": [
+        "B1",
+        "C1"
+      ]
+    },
+    {
+      "category": "text_quality",
+      "subject": "疑似错字",
+      "expected": "deviation",
+      "refs": [
+        "C6"
+      ]
+    },
+    {
+      "category": "mandatory",
+      "subject": "授权书",
+      "expected": "no_evidence",
+      "refs": [
+        "A6"
+      ]
+    }
+  ],
+  "V02": [
+    {
+      "category": "mandatory",
+      "subject": "交付",
+      "expected": "deviation",
+      "refs": [
+        "A2",
+        "B2",
+        "C3"
+      ]
+    },
+    {
+      "category": "deviation",
+      "subject": "质保",
+      "expected": "deviation",
+      "refs": [
+        "A3",
+        "C4"
+      ]
+    },
+    {
+      "category": "visibility",
+      "subject": "夜间值守",
+      "expected": "no_evidence",
+      "refs": [
+        "A4"
+      ]
+    },
+    {
+      "category": "top_score",
+      "subject": "合同业绩",
+      "expected": "deviation",
+      "refs": [
+        "A5",
+        "B3",
+        "B4",
+        "B5"
+      ],
+      "gap": 1
+    },
+    {
+      "category": "consistency",
+      "subject": "交付期限一致性",
+      "expected": "deviation",
+      "refs": [
+        "B2",
+        "C3"
+      ]
+    },
+    {
+      "category": "consistency",
+      "subject": "项目编号一致性",
+      "expected": "deviation",
+      "refs": [
+        "B1",
+        "C1"
+      ]
+    },
+    {
+      "category": "text_quality",
+      "subject": "模板残留",
+      "expected": "deviation",
+      "refs": [
+        "C6"
+      ]
+    },
+    {
+      "category": "mandatory",
+      "subject": "投标人须提供现场培训服务。",
+      "expected": "pass",
+      "refs": [
+        "A6",
+        "C7"
+      ]
+    }
+  ],
+  "V03": [
+    {
+      "category": "mandatory",
+      "subject": "交付",
+      "expected": "needs_review",
+      "refs": [
+        "A2",
+        "B2",
+        "C3"
+      ]
+    },
+    {
+      "category": "deviation",
+      "subject": "质保",
+      "expected": "needs_review",
+      "refs": [
+        "A3",
+        "C4"
+      ]
+    },
+    {
+      "category": "visibility",
+      "subject": "夜间值守",
+      "expected": "needs_review",
+      "refs": [
+        "A4",
+        "C5"
+      ]
+    },
+    {
+      "category": "top_score",
+      "subject": "合同业绩",
+      "expected": "pass",
+      "refs": [
+        "A5",
+        "B3",
+        "B4",
+        "B5",
+        "B6"
+      ],
+      "gap": 0
+    },
+    {
+      "category": "consistency",
+      "subject": "交付期限一致性",
+      "expected": "needs_review",
+      "refs": [
+        "B2",
+        "C3"
+      ]
+    },
+    {
+      "category": "consistency",
+      "subject": "项目编号一致性",
+      "expected": "pass",
+      "refs": [
+        "B1",
+        "C1"
+      ]
+    },
+    {
+      "category": "text_quality",
+      "subject": "文字规则扫描",
+      "expected": "needs_review",
+      "refs": []
+    },
+    {
+      "category": "mandatory",
+      "subject": "授权书",
+      "expected": "no_evidence",
+      "refs": [
+        "A6"
+      ]
+    }
+  ],
+  "V04": [
+    {
+      "category": "mandatory",
+      "subject": "交付",
+      "expected": "deviation",
+      "refs": [
+        "A2",
+        "B2",
+        "C3"
+      ]
+    },
+    {
+      "category": "deviation",
+      "subject": "质保",
+      "expected": "pass",
+      "refs": [
+        "A3",
+        "C4"
+      ]
+    },
+    {
+      "category": "visibility",
+      "subject": "夜间值守",
+      "expected": "pass",
+      "refs": [
+        "A4",
+        "C5"
+      ]
+    },
+    {
+      "category": "top_score",
+      "subject": "合同业绩",
+      "expected": "deviation",
+      "refs": [
+        "A5",
+        "B3"
+      ],
+      "gap": 2
+    },
+    {
+      "category": "consistency",
+      "subject": "交付期限一致性",
+      "expected": "pass",
+      "refs": [
+        "B2",
+        "C3"
+      ]
+    },
+    {
+      "category": "consistency",
+      "subject": "项目编号一致性",
+      "expected": "pass",
+      "refs": [
+        "B1",
+        "C1"
+      ]
+    },
+    {
+      "category": "text_quality",
+      "subject": "重复字",
+      "expected": "deviation",
+      "refs": [
+        "C6"
+      ]
+    },
+    {
+      "category": "mandatory",
+      "subject": "投标人须提供现场培训服务。",
+      "expected": "needs_review",
+      "refs": [
+        "A6",
+        "C7"
+      ]
+    }
+  ],
+  "V05": [
+    {
+      "category": "mandatory",
+      "subject": "交付",
+      "expected": "needs_review",
+      "refs": [
+        "A2",
+        "B2",
+        "C3"
+      ]
+    },
+    {
+      "category": "deviation",
+      "subject": "质保",
+      "expected": "deviation",
+      "refs": [
+        "A3",
+        "C4"
+      ]
+    },
+    {
+      "category": "visibility",
+      "subject": "夜间值守",
+      "expected": "needs_review",
+      "refs": [
+        "A4",
+        "C5"
+      ]
+    },
+    {
+      "category": "top_score",
+      "subject": "合同业绩",
+      "expected": "pass",
+      "refs": [
+        "A5",
+        "B3",
+        "B4",
+        "B5",
+        "B6"
+      ],
+      "gap": 0
+    },
+    {
+      "category": "consistency",
+      "subject": "交付期限一致性",
+      "expected": "needs_review",
+      "refs": [
+        "B2",
+        "C3"
+      ]
+    },
+    {
+      "category": "consistency",
+      "subject": "项目编号一致性",
+      "expected": "deviation",
+      "refs": [
+        "B1",
+        "C1"
+      ]
+    },
+    {
+      "category": "text_quality",
+      "subject": "模板残留",
+      "expected": "deviation",
+      "refs": [
+        "C6"
+      ]
+    },
+    {
+      "category": "mandatory",
+      "subject": "授权书",
+      "expected": "no_evidence",
+      "refs": [
+        "A6"
+      ]
+    }
+  ],
+  "V06": [
+    {
+      "category": "mandatory",
+      "subject": "交付",
+      "expected": "needs_review",
+      "refs": [
+        "A2",
+        "B2",
+        "C3"
+      ]
+    },
+    {
+      "category": "deviation",
+      "subject": "质保",
+      "expected": "pass",
+      "refs": [
+        "A3",
+        "C4"
+      ]
+    },
+    {
+      "category": "visibility",
+      "subject": "夜间值守",
+      "expected": "needs_review",
+      "refs": [
+        "A4",
+        "C5"
+      ]
+    },
+    {
+      "category": "top_score",
+      "subject": "合同业绩",
+      "expected": "deviation",
+      "refs": [
+        "A5",
+        "B3",
+        "B4"
+      ],
+      "gap": 1
+    },
+    {
+      "category": "consistency",
+      "subject": "交付期限一致性",
+      "expected": "needs_review",
+      "refs": [
+        "B2",
+        "C3"
+      ]
+    },
+    {
+      "category": "consistency",
+      "subject": "项目编号一致性",
+      "expected": "pass",
+      "refs": [
+        "B1",
+        "C1"
+      ]
+    },
+    {
+      "category": "text_quality",
+      "subject": "疑似错字",
+      "expected": "deviation",
+      "refs": [
+        "C6"
+      ]
+    },
+    {
+      "category": "mandatory",
+      "subject": "投标人须提供现场培训服务。",
+      "expected": "deviation",
+      "refs": [
+        "A6",
+        "C7"
+      ]
+    }
+  ],
+  "V07": [
+    {
+      "category": "mandatory",
+      "subject": "交付",
+      "expected": "pass",
+      "refs": [
+        "A2",
+        "B2",
+        "C3"
+      ]
+    },
+    {
+      "category": "deviation",
+      "subject": "质保",
+      "expected": "deviation",
+      "refs": [
+        "A3",
+        "C4"
+      ]
+    },
+    {
+      "category": "visibility",
+      "subject": "夜间值守",
+      "expected": "pass",
+      "refs": [
+        "A4",
+        "C5"
+      ]
+    },
+    {
+      "category": "top_score",
+      "subject": "合同业绩",
+      "expected": "pass",
+      "refs": [
+        "A5",
+        "B3",
+        "B4",
+        "B5"
+      ],
+      "gap": 0
+    },
+    {
+      "category": "consistency",
+      "subject": "交付期限一致性",
+      "expected": "pass",
+      "refs": [
+        "B2",
+        "C3"
+      ]
+    },
+    {
+      "category": "consistency",
+      "subject": "项目编号一致性",
+      "expected": "deviation",
+      "refs": [
+        "B1",
+        "C1"
+      ]
+    },
+    {
+      "category": "text_quality",
+      "subject": "疑似错字",
+      "expected": "deviation",
+      "refs": [
+        "C6"
+      ]
+    },
+    {
+      "category": "mandatory",
+      "subject": "授权书",
+      "expected": "no_evidence",
+      "refs": [
+        "A6"
+      ]
+    }
+  ],
+  "V08": [
+    {
+      "category": "mandatory",
+      "subject": "交付",
+      "expected": "pass",
+      "refs": [
+        "A2",
+        "B2",
+        "C3"
+      ]
+    },
+    {
+      "category": "deviation",
+      "subject": "质保",
+      "expected": "pass",
+      "refs": [
+        "A3",
+        "C4"
+      ]
+    },
+    {
+      "category": "visibility",
+      "subject": "夜间值守",
+      "expected": "no_evidence",
+      "refs": [
+        "A4"
+      ]
+    },
+    {
+      "category": "top_score",
+      "subject": "合同业绩",
+      "expected": "deviation",
+      "refs": [
+        "A5",
+        "B3",
+        "B4"
+      ],
+      "gap": 1
+    },
+    {
+      "category": "consistency",
+      "subject": "交付期限一致性",
+      "expected": "pass",
+      "refs": [
+        "B2",
+        "C3"
+      ]
+    },
+    {
+      "category": "consistency",
+      "subject": "项目编号一致性",
+      "expected": "pass",
+      "refs": [
+        "B1",
+        "C1"
+      ]
+    },
+    {
+      "category": "text_quality",
+      "subject": "文字规则扫描",
+      "expected": "needs_review",
+      "refs": []
+    },
+    {
+      "category": "mandatory",
+      "subject": "投标人须提供现场培训服务。",
+      "expected": "pass",
+      "refs": [
+        "A6",
+        "C7"
+      ]
+    }
+  ]
+}

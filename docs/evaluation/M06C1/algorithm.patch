@@ -1,0 +1,106 @@
+--- a/backend/app/bid_checks.py
++++ b/backend/app/bid_checks.py
+@@ -106,17 +106,29 @@
+     return f"text:{doc}:" + sha256(normalize(quote).encode()).hexdigest()
+ 
+ 
++# “安桩” also occurs in foundation work. Only flag equipment installation contexts.
++_INSTALL = re.compile(
++    r"(?:设备|仪器|终端|机组|主机|控制柜|机柜|水泵|电机|传感器|服务器|系统|软件|摄像头)"
++    r"(?:的|已|完成|进行)?(?P<word>安桩|安装装|安妆)(?=后|前|时|调试|完毕|完成|到位|及|并|工作|$)"
++)
++_FOUNDATION = re.compile(r"基坑|地基|桩基|打桩|桩位|基桩|桩身|桩施工|桩孔|护桩")
++
++
+ def correction(quote):
+     for match in REPEAT.finditer(quote):
+         # The second character may belong to the next word, e.g. 项目 + 目标.
+         if match[2] != match[1] and re.match(
+-            "目标|目录|目前|标准|标识|标书|收款|收据|收费|收到|付款|付费|付清|同意|同时|同行|同类|"
++            "交通|交易|交接|交货|交验|交叉|交警|交流|交互|交工|目标|目录|目前|标准|标识|标书|收款|收据|收费|收到|付款|付费|付清|同意|同时|同行|同类|"
+             "保证|保障|保修|保险|人力|管理|时间|完成|要求|服务|文件|期间|定期|采购|安装|交付",
+             quote[match.start(2) :],
+         ):
+             continue
+         if match[2] in (match[1], match[1][-1]):
+             return "重复字", quote[: match.start()] + match[1] + quote[match.end(2) :]
++    installation = _INSTALL.search(quote)
++    if installation and not _FOUNDATION.search(quote):
++        start, end = installation.span("word")
++        return "疑似错字", quote[:start] + "安装" + quote[end:]
+     for old, new in TYPO.items():
+         if old in quote:
+             return "疑似错字", quote.replace(old, new)
+--- a/backend/app/review_rules.py
++++ b/backend/app/review_rules.py
+@@ -8,7 +8,11 @@
+ from pydantic import BaseModel
+ 
+ QWEN = "qwen2.5:7b"
+-_NUMBER = r"(?:\d+(?:\.\d+)?|[一二三四五六七八九十两]+)"
++_FINANCIAL = str.maketrans("壹贰貳叁參肆伍陆陸柒捌玖拾", "一二二三三四五六六七八九十")
++# Consume unsupported scales as a whole rather than interpreting the suffix.
++_NUMBER = (
++    r"(?:\d+(?:\.\d+)?|[一二三四五六七八九十两壹贰貳叁參肆伍陆陸柒捌玖拾零〇百佰千仟万萬亿億]+)"
++)
+ _UNIT = r"(?:个?工作日|个?自然日|个月|年|月|天|小时)"
+ _DURATION = re.compile(f"({_NUMBER})\\s*({_UNIT})")
+ _REQUIRED = re.compile(r"必须|应当|应提供|须|不得|应在|应于|无效投标|投标无效|废标|★|强制|否决")
+@@ -24,6 +28,7 @@
+ 
+ 
+ def number(s):
++    s = s.translate(_FINANCIAL)
+     if s[0].isdigit():
+         return Decimal(s)
+     digits = {"两": 2, **{c: i + 1 for i, c in enumerate("一二三四五六七八九")}}
+@@ -39,6 +44,9 @@
+ def duration(s):
+     matches = list(_DURATION.finditer(s))
+     if len(matches) != 1:
++        return None
++    start = matches[0].start()
++    if start and re.fullmatch(_NUMBER, s[start - 1]):
+         return None
+     n = number(matches[0][1])
+     if n is None:
+@@ -156,8 +164,39 @@
+     return {"outcome": outcome, "reason": reason, "bids": list(bids)}
+ 
+ 
++_SERVICE_REQUEST = re.compile(
++    r"(?:投标人|供应商|中标人)?(?:必须|须|应当|应)提供([\u4e00-\u9fff]{2,18}服务)[。；;]?"
++)
++_REFUSAL = re.compile(r"(?:我方|我司|本单位|本公司|本企业)?(?:明确)?(?:不|无法|不能|拒绝|不予)提供")
++
++
++def service_refusal(condition, blocks):
++    """Only an unconditional, same-object refusal can establish a breach here."""
++    request = _SERVICE_REQUEST.fullmatch(re.sub(r"\s+", "", condition))
++    if not request or re.search("及|和|与|或|以及|若|除|但", request[1]):
++        return None
++    target = request[1]
++    responses = []
++    refusals = 0
++    for block, quote in statements(blocks):
++        compact = re.sub(r"\s+", "", quote)
++        if target not in compact or compact in (target, target + "承诺"):
++            continue
++        responses.append((block, quote))
++        if compact.endswith(target) and _REFUSAL.fullmatch(compact.removesuffix(target)):
++            refusals += 1
++    if not refusals:
++        return None
++    if refusals != len(responses):
++        return result("needs_review", "同一服务存在拒绝及其他表述，请核对承诺范围。", responses)
++    return result("deviation", f"要求提供{target}，投标响应明确拒绝提供。", responses)
++
++
+ def rule_judge(req, blocks):
+     """Use all selected blocks for numeric conflicts, even when outside semantic top-k."""
++    refusal = service_refusal(req["condition"], blocks)
++    if refusal:
++        return refusal
+     subject = req["subject"]
+     if subject not in ("质保", "交付", "响应时间", "有效期"):
+         return None

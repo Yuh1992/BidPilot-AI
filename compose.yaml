@@ -1,0 +1,21 @@
+name: bidpilot
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: bidpilot
+      POSTGRES_PASSWORD: ${BIDPILOT_ADMIN_PASSWORD:?Run deploy/database/init-env.ps1}
+      BIDPILOT_APP_PASSWORD: ${BIDPILOT_APP_PASSWORD:?Run deploy/database/init-env.ps1}
+    ports:
+      - "127.0.0.1:15432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./deploy/database/01-init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "bidpilot_app", "-d", "bidpilot"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 10s
+volumes:
+  postgres_data:

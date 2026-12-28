@@ -1,0 +1,1120 @@
+{
+  "start": "2026-12-28T10:00:10.640177+08:00",
+  "python": "3.12.8",
+  "ollama": "0.40.19",
+  "digest": "f82b76f2f2eb1d5637d90747466fadedc7101e2407bab19910cdedd8e5f821db",
+  "revisions": {
+    "BAAI/bge-small-zh-v1.5": "7999e1d3359715c523056ef9478215996d62a620",
+    "BAAI/bge-reranker-base": "2cfc18c9415c912f9d8155881c133215df768a70"
+  },
+  "inputs": "870515467b9b0eb52797845f8d1fa1864b6e094924d83f810d49c4fead50b073",
+  "code": {
+    "__init__.py": "2b908851c24c0a50e06bd22a07a035eeec0dbcfe1db8bbbf8447bcd4f1e1fff6",
+    "bid_checks.py": "c77996d1625d4cc816a4403619dc40dff0641810cd299e5713e95debce3cdd38",
+    "db.py": "0fea5e1a9c24f3842ec3f75ac3fb09739701bfceb5742da8f5cca72dd16f43e7",
+    "documents.py": "844161e40fd5cdd0511e5c0bf4e5813e1c5cf37047042309bc3a0a9f0c056ef3",
+    "main.py": "6926d287a5c21deb4495b83493a5c7f40b7d1481b4b1e2618bc2836e016a1b8e",
+    "parsing.py": "c4f1bfffc863cf6b84536b261f886cac06c9610aedb05da3ab9d600cb0408d1a",
+    "reporting.py": "e4c291858d35910f7bd0e90425cf7e17ca6f156563fd87c6d57320c032c41024",
+    "retrieval.py": "caf66d3a9ce0462e692d3387ac1d548afd7ee7717ae292418a9e1d4b2192277a",
+    "review_rules.py": "a9a5b38dfc5c9e3b685af94d3d7bb6ec41591090ddc90013ff098815af627980",
+    "reviews.py": "ccec3a90ac6b58c6252b3a28694d35db83f3c559ecd2c4fee080550a879c75d4",
+    "schemas.py": "c603c2bc5482b1a64eac5c7f4ea9f2108dd7f4d6c8ba1bbbeefb6a83ce615cd4",
+    "scoring.py": "dc0e1e759b20421473cfa60103a327b57e3a16a5c6728db0ad536901191e003f",
+    "workflow.py": "69c028db85d4a1e7c8c18921c481c85a0b3b3b74130db7963ccb19ab89847d2e",
+    "eval_m06c.py": "6b7cde9c8ffef3250db7c617ce7b43179b612da2421324e27d6de6831c6e1aca"
+  },
+  "schema": "0004_scoring",
+  "cases": {
+    "U01": {
+      "items": [
+        {
+          "category": "deviation",
+          "subject": "质保",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A2",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C2",
+              "span": [
+                0,
+                8
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "mandatory",
+          "subject": "投标人须提供上门巡检服务。",
+          "outcome": "no_evidence",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A3",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "项目编号一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "text_quality",
+          "subject": "重复字",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "C4",
+              "span": [
+                0,
+                6
+              ],
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "versions": {
+        "A": {
+          "id": "7a0ea89b-7824-4a02-a3f8-ca504b51d623",
+          "sha256": "983538a0b3607a703370d9029e8871c30f497a42a7f8b8adcb6dc8acaf4e6a66"
+        },
+        "B": {
+          "id": "cb8dbe7b-5da7-49d0-a471-b27561dd4aca",
+          "sha256": "cc84d1bde5fd40bf6dec6ca14d15d101b2c607404abe9a9957865a29c685c506"
+        },
+        "C": {
+          "id": "afe822db-08a8-411c-84f4-4be6186343c2",
+          "sha256": "d742a79d1a1af48121f85da4b5036576313b4feb04451d5bcabc0eac6100ded6"
+        }
+      },
+      "seconds": 26.5825,
+      "id": "3f7d1194-97ad-4640-8103-1920fc5cc584",
+      "status": "completed",
+      "error_code": null,
+      "config": {
+        "llm": "qwen2.5:7b",
+        "rrf_k": 60,
+        "top_k": 5,
+        "pipeline": "m05.1",
+        "reranker": "BAAI/bge-reranker-base",
+        "embedding": "BAAI/bge-small-zh-v1.5"
+      },
+      "total_checks": 4
+    },
+    "U02": {
+      "items": [
+        {
+          "category": "deviation",
+          "subject": "质保",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A2",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C2",
+              "span": [
+                0,
+                8
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "mandatory",
+          "subject": "投标人须提供操作指导服务。",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A3",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "项目编号一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "text_quality",
+          "subject": "文字规则扫描",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": []
+        }
+      ],
+      "versions": {
+        "A": {
+          "id": "b5cc003a-d13f-4c46-8f7b-9afc39d70055",
+          "sha256": "e24b44036f89e03ee22e941840d8e0a9e81140d6c7ca0e9576631e6d9408c35e"
+        },
+        "B": {
+          "id": "c3d2b3fd-3b0f-4447-9eb7-499151377114",
+          "sha256": "0725e5d07f90b96a7c96ec042e3f0e7c77bc7be643bee16bfba7150a8c30015e"
+        },
+        "C": {
+          "id": "2b252dad-6795-4af3-bdf8-133a436b9733",
+          "sha256": "4e7584d90df65741fba1cb5bc07988f7bf1fdbfb14a4588a89f3636747540066"
+        }
+      },
+      "seconds": 3.4699,
+      "id": "889cb823-3c7a-4241-8549-677041ebb5d5",
+      "status": "completed",
+      "error_code": null,
+      "config": {
+        "llm": "qwen2.5:7b",
+        "rrf_k": 60,
+        "top_k": 5,
+        "pipeline": "m05.1",
+        "reranker": "BAAI/bge-reranker-base",
+        "embedding": "BAAI/bge-small-zh-v1.5"
+      },
+      "total_checks": 4
+    },
+    "U03": {
+      "items": [
+        {
+          "category": "deviation",
+          "subject": "质保",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A2",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C2",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "mandatory",
+          "subject": "投标人须提供数据迁移服务。",
+          "outcome": "no_evidence",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A3",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "项目编号一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "text_quality",
+          "subject": "重复字",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "C4",
+              "span": [
+                0,
+                6
+              ],
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "versions": {
+        "A": {
+          "id": "eeb1864b-980d-4f0a-a747-614caf9c5131",
+          "sha256": "fb0e92f9c0baf5544d077b62c7b066f945e22f275e6e0cf2fb0bfcf9211f3a25"
+        },
+        "B": {
+          "id": "a1d98098-f1a3-4a42-9be9-24574d19ce77",
+          "sha256": "cee79764e88a17ad8b89ab161b2a63a1bdd7968ae405128392736541d63b9799"
+        },
+        "C": {
+          "id": "3d7ed366-3ccc-43cb-8a4a-d3b664cd2d19",
+          "sha256": "71b49c2622c0f5ca3a16d4f77422a6bcc3e2679c5594e03ab730c827fe90ec60"
+        }
+      },
+      "seconds": 3.6563,
+      "id": "a6d5f020-cef4-489a-9238-43bbe9731b28",
+      "status": "completed",
+      "error_code": null,
+      "config": {
+        "llm": "qwen2.5:7b",
+        "rrf_k": 60,
+        "top_k": 5,
+        "pipeline": "m05.1",
+        "reranker": "BAAI/bge-reranker-base",
+        "embedding": "BAAI/bge-small-zh-v1.5"
+      },
+      "total_checks": 4
+    },
+    "U04": {
+      "items": [
+        {
+          "category": "deviation",
+          "subject": "质保",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A2",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C2",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "mandatory",
+          "subject": "投标人须提供现场调试服务。",
+          "outcome": "no_evidence",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A3",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "项目编号一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "text_quality",
+          "subject": "文字规则扫描",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": []
+        }
+      ],
+      "versions": {
+        "A": {
+          "id": "8ee93694-ed40-4ae1-9469-9be675bee7eb",
+          "sha256": "d15d563f0d233776c51ae3f0d127d12d50a5adec34f65dae6249838846183aa9"
+        },
+        "B": {
+          "id": "69175819-05e3-4723-a56a-950df77d603f",
+          "sha256": "fb99e400d9156ffbc1fb72031b4306ce432ea2ace4e0b4fee84bcbd137cf2a12"
+        },
+        "C": {
+          "id": "0b9986c5-6761-475b-848a-ffba506c6f89",
+          "sha256": "03e423701421d4eceab86b009fbb7ab955ffa1bb3b8cfa8ed5f931e36c823fb5"
+        }
+      },
+      "seconds": 4.2464,
+      "id": "975dce2b-adbd-477b-8ace-18ecb15a2bcb",
+      "status": "completed",
+      "error_code": null,
+      "config": {
+        "llm": "qwen2.5:7b",
+        "rrf_k": 60,
+        "top_k": 5,
+        "pipeline": "m05.1",
+        "reranker": "BAAI/bge-reranker-base",
+        "embedding": "BAAI/bge-small-zh-v1.5"
+      },
+      "total_checks": 4
+    },
+    "U05": {
+      "items": [
+        {
+          "category": "deviation",
+          "subject": "质保",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A2",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C2",
+              "span": [
+                0,
+                8
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "mandatory",
+          "subject": "投标人须提供远程支持服务。",
+          "outcome": "no_evidence",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A3",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "项目编号一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "text_quality",
+          "subject": "文字规则扫描",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": []
+        }
+      ],
+      "versions": {
+        "A": {
+          "id": "951f70fb-1e42-40b8-9560-ed5622f5529d",
+          "sha256": "d82a9c60c362ad490c3cd89e50f6470a1ba7a81b1af0b2fa1baf82b5b3d47b4a"
+        },
+        "B": {
+          "id": "7c37d189-9b22-4ab3-b755-f6f0f61db653",
+          "sha256": "5a0c0b362ed5235fc79caca2a70bd901163b987f95257098f94599071ca3130c"
+        },
+        "C": {
+          "id": "12682eef-b72e-4527-bc70-891446922c94",
+          "sha256": "1cf1ccb187ce1e069efba497a64420eccc77137be62945518d0b4c739b55f942"
+        }
+      },
+      "seconds": 3.982,
+      "id": "1d79c233-b59a-4c53-b803-3b44b446ddc5",
+      "status": "completed",
+      "error_code": null,
+      "config": {
+        "llm": "qwen2.5:7b",
+        "rrf_k": 60,
+        "top_k": 5,
+        "pipeline": "m05.1",
+        "reranker": "BAAI/bge-reranker-base",
+        "embedding": "BAAI/bge-small-zh-v1.5"
+      },
+      "total_checks": 4
+    },
+    "U06": {
+      "items": [
+        {
+          "category": "deviation",
+          "subject": "质保",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A2",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C2",
+              "span": [
+                0,
+                8
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "mandatory",
+          "subject": "投标人须提供设备校准服务。",
+          "outcome": "no_evidence",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A3",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "项目编号一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "text_quality",
+          "subject": "重复字",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "C4",
+              "span": [
+                0,
+                7
+              ],
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "versions": {
+        "A": {
+          "id": "7c091aca-d79c-4cdf-8b95-8b20fbbe14a7",
+          "sha256": "9207d46505fe15f681c1ee2d6be22cc90be130aa642ba1f920f60b6aabb01cb3"
+        },
+        "B": {
+          "id": "76ee588a-75ef-43fd-b911-0333f1acf003",
+          "sha256": "76267dc90aa34c2ec3e9fc71d303b5fd60dc89075054b7fc31030467fe33880c"
+        },
+        "C": {
+          "id": "3d3c11db-764f-430f-a433-7f1a4427d51d",
+          "sha256": "aa2ba4c51676ef799342cfcd3f622d8750d4532b8dd4642cbeb49fba8f1b593c"
+        }
+      },
+      "seconds": 4.1374,
+      "id": "fb1a43b5-e72d-4f56-a4f5-d245338c0d26",
+      "status": "completed",
+      "error_code": null,
+      "config": {
+        "llm": "qwen2.5:7b",
+        "rrf_k": 60,
+        "top_k": 5,
+        "pipeline": "m05.1",
+        "reranker": "BAAI/bge-reranker-base",
+        "embedding": "BAAI/bge-small-zh-v1.5"
+      },
+      "total_checks": 4
+    },
+    "U07": {
+      "items": [
+        {
+          "category": "deviation",
+          "subject": "质保",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A2",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C2",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "mandatory",
+          "subject": "投标人须提供技术咨询服务。",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A3",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "项目编号一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "text_quality",
+          "subject": "文字规则扫描",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": []
+        }
+      ],
+      "versions": {
+        "A": {
+          "id": "26fc6190-5991-4af6-9f67-7a084182f2a7",
+          "sha256": "e88ee344249e50e870202dc75cc27f8131e12b6b0cbd652f6877131ce90be149"
+        },
+        "B": {
+          "id": "70b6f723-bf1e-4a47-8145-7632f1753b80",
+          "sha256": "1a354644a82b0852743526b18bb1484cf97f57c3f7ad480265c4821ef53d6dca"
+        },
+        "C": {
+          "id": "77f47f34-138e-4c76-8b0c-a6f85e71628e",
+          "sha256": "3574ec834423be2c0f7208d46e4ccb69ed61eeb2016206a335472c59be414ce1"
+        }
+      },
+      "seconds": 3.541,
+      "id": "db475c1c-65dc-4dd8-942f-7353814f7951",
+      "status": "completed",
+      "error_code": null,
+      "config": {
+        "llm": "qwen2.5:7b",
+        "rrf_k": 60,
+        "top_k": 5,
+        "pipeline": "m05.1",
+        "reranker": "BAAI/bge-reranker-base",
+        "embedding": "BAAI/bge-small-zh-v1.5"
+      },
+      "total_checks": 4
+    },
+    "U08": {
+      "items": [
+        {
+          "category": "deviation",
+          "subject": "质保",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A2",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C2",
+              "span": [
+                0,
+                8
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "mandatory",
+          "subject": "投标人须提供现场演示服务。",
+          "outcome": "no_evidence",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A3",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "项目编号一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "text_quality",
+          "subject": "文字规则扫描",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": []
+        }
+      ],
+      "versions": {
+        "A": {
+          "id": "ad5843bd-89b7-485c-9b3e-1c28454ebc4c",
+          "sha256": "2c0427fefa4fc943916e99af9e2965dd711ac9a9183db71f18be08721ec9a8d8"
+        },
+        "B": {
+          "id": "0e4ae811-16d9-4bc8-a859-0edb10d0a1fa",
+          "sha256": "0fcc5a3a8f863e652287818e2775c5be221f30fc5b75013dbca965f0cee43385"
+        },
+        "C": {
+          "id": "4cd38986-3518-4453-9102-857619d2c571",
+          "sha256": "dab532ca769ddb99282ed573576c6fdb6540e867368b6be9494eabef70158680"
+        }
+      },
+      "seconds": 3.7917,
+      "id": "bedb8f10-c085-466c-a1f8-3bd8fe1fa7fa",
+      "status": "completed",
+      "error_code": null,
+      "config": {
+        "llm": "qwen2.5:7b",
+        "rrf_k": 60,
+        "top_k": 5,
+        "pipeline": "m05.1",
+        "reranker": "BAAI/bge-reranker-base",
+        "embedding": "BAAI/bge-small-zh-v1.5"
+      },
+      "total_checks": 4
+    },
+    "U09": {
+      "items": [
+        {
+          "category": "deviation",
+          "subject": "质保",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A2",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C2",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "mandatory",
+          "subject": "投标人须提供应急演练服务。",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A3",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "项目编号一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "text_quality",
+          "subject": "重复字",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "C4",
+              "span": [
+                0,
+                6
+              ],
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "versions": {
+        "A": {
+          "id": "d0ac4925-227e-4f3a-a556-9787056e7adb",
+          "sha256": "0628ed0c2ee42534c89a7840c8782017e3815bd4bdd36b3b650105d82f0e9922"
+        },
+        "B": {
+          "id": "ef91c50e-1218-4597-a99c-86b72af48dd2",
+          "sha256": "66ddf0b329208c26d3a82fbf8cf7443906195437f5ec988d159cd8360b0a0557"
+        },
+        "C": {
+          "id": "ac3aa892-08ca-46ab-9ed5-5169f1527854",
+          "sha256": "e8564d65903972a066ed0c8c61dd0a65807c748ca197c897a544c66712fa49d2"
+        }
+      },
+      "seconds": 3.6839,
+      "id": "579679c6-ff4a-4fd3-b9fb-71070cabb597",
+      "status": "completed",
+      "error_code": null,
+      "config": {
+        "llm": "qwen2.5:7b",
+        "rrf_k": 60,
+        "top_k": 5,
+        "pipeline": "m05.1",
+        "reranker": "BAAI/bge-reranker-base",
+        "embedding": "BAAI/bge-small-zh-v1.5"
+      },
+      "total_checks": 4
+    },
+    "U10": {
+      "items": [
+        {
+          "category": "deviation",
+          "subject": "质保",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A2",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C2",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "mandatory",
+          "subject": "投标人须提供年度维护服务。",
+          "outcome": "no_evidence",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A3",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "项目编号一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "text_quality",
+          "subject": "重复字",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "C4",
+              "span": [
+                0,
+                8
+              ],
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "versions": {
+        "A": {
+          "id": "56b7bc29-608c-4e4d-b330-9c8bb4a6a660",
+          "sha256": "29acaccce07bc37e636cea1603ee52156e9e011a77caed33283ca1309951fe32"
+        },
+        "B": {
+          "id": "85c90fa4-b56f-46fa-a6c6-b6c117eaa904",
+          "sha256": "1c0193c8badf4f71c5c4784e2a01ff64113b1c32c7aa3d6ddf81d28fed911486"
+        },
+        "C": {
+          "id": "4df0725f-015b-4ca6-a61f-b1a8c2bbfe71",
+          "sha256": "a3560cec513ab8acb376c1c526bc1500916eb93a4e05e3e0c74aa8ec560b9fb9"
+        }
+      },
+      "seconds": 3.8567,
+      "id": "67919bf8-f966-4a72-9af1-9d511562c9df",
+      "status": "completed",
+      "error_code": null,
+      "config": {
+        "llm": "qwen2.5:7b",
+        "rrf_k": 60,
+        "top_k": 5,
+        "pipeline": "m05.1",
+        "reranker": "BAAI/bge-reranker-base",
+        "embedding": "BAAI/bge-small-zh-v1.5"
+      },
+      "total_checks": 4
+    }
+  },
+  "end": "2026-12-28T10:01:16.151752+08:00"
+}

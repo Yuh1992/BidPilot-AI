@@ -1,0 +1,1861 @@
+{
+  "start": "2026-12-28T10:03:13.006905+08:00",
+  "python": "3.12.8",
+  "ollama": "0.40.19",
+  "digest": "f82b76f2f2eb1d5637d90747466fadedc7101e2407bab19910cdedd8e5f821db",
+  "revisions": {
+    "BAAI/bge-small-zh-v1.5": "7999e1d3359715c523056ef9478215996d62a620",
+    "BAAI/bge-reranker-base": "2cfc18c9415c912f9d8155881c133215df768a70"
+  },
+  "inputs": "98bed27935954b5a83911a558dffb1aaf981e91875cb94fd10381da17860fe9c",
+  "code": {
+    "__init__.py": "2b908851c24c0a50e06bd22a07a035eeec0dbcfe1db8bbbf8447bcd4f1e1fff6",
+    "bid_checks.py": "cacf1363d1bc825f6466cf21211d432676bbecc89030fc5b70da54eedde0172c",
+    "db.py": "0fea5e1a9c24f3842ec3f75ac3fb09739701bfceb5742da8f5cca72dd16f43e7",
+    "documents.py": "844161e40fd5cdd0511e5c0bf4e5813e1c5cf37047042309bc3a0a9f0c056ef3",
+    "main.py": "6926d287a5c21deb4495b83493a5c7f40b7d1481b4b1e2618bc2836e016a1b8e",
+    "parsing.py": "c4f1bfffc863cf6b84536b261f886cac06c9610aedb05da3ab9d600cb0408d1a",
+    "reporting.py": "e4c291858d35910f7bd0e90425cf7e17ca6f156563fd87c6d57320c032c41024",
+    "retrieval.py": "caf66d3a9ce0462e692d3387ac1d548afd7ee7717ae292418a9e1d4b2192277a",
+    "review_rules.py": "4681ca2a2c2060e4d19e6791ec1f27bbee84eb9405a6ec567cc732ed6d01c2c8",
+    "reviews.py": "ccec3a90ac6b58c6252b3a28694d35db83f3c559ecd2c4fee080550a879c75d4",
+    "schemas.py": "c603c2bc5482b1a64eac5c7f4ea9f2108dd7f4d6c8ba1bbbeefb6a83ce615cd4",
+    "scoring.py": "dc0e1e759b20421473cfa60103a327b57e3a16a5c6728db0ad536901191e003f",
+    "workflow.py": "69c028db85d4a1e7c8c18921c481c85a0b3b3b74130db7963ccb19ab89847d2e",
+    "eval_m06c.py": "6b7cde9c8ffef3250db7c617ce7b43179b612da2421324e27d6de6831c6e1aca"
+  },
+  "schema": "0004_scoring",
+  "cases": {
+    "V01": {
+      "items": [
+        {
+          "category": "mandatory",
+          "subject": "交付",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A2",
+              "span": [
+                0,
+                19
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B2",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "deviation",
+          "subject": "质保",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A3",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C4",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "visibility",
+          "subject": "夜间值守",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A4",
+              "span": [
+                0,
+                17
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C5",
+              "span": [
+                0,
+                25
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "top_score",
+          "subject": "合同业绩",
+          "outcome": "pass",
+          "gap": 0,
+          "evidence": [
+            {
+              "ref": "A5",
+              "span": [
+                0,
+                23
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B3",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B4",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B5",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "mandatory",
+          "subject": "授权书",
+          "outcome": "no_evidence",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A6",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "交付期限一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B2",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "项目编号一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "text_quality",
+          "subject": "疑似错字",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "C6",
+              "span": [
+                0,
+                6
+              ],
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "versions": {
+        "A": {
+          "id": "a2415c41-1c17-4a6a-bb1e-9ce2abbafcbb",
+          "sha256": "3be32fd343041d68e87ee00eee4e19fcaaf58d6c8ffea33e142a39f5278ff25d"
+        },
+        "B": {
+          "id": "66d95593-796f-491d-aa09-ea635676a447",
+          "sha256": "a12927cae7e9e2f0161b0ba2bcb1b6c5c85343c34ba0e014528eeba5a0f27ca9"
+        },
+        "C": {
+          "id": "95e3e300-1d20-4396-9edd-5e581203d45d",
+          "sha256": "00bc93d6d9ba2cbc3f8d5b795485019f233bdf97235f0a8f7b2eab07c9abcbd1"
+        }
+      },
+      "seconds": 22.0753,
+      "id": "8474df77-16e1-4dbe-81f4-39847d3185f8",
+      "status": "completed",
+      "error_code": null,
+      "config": {
+        "llm": "qwen2.5:7b",
+        "rrf_k": 60,
+        "top_k": 5,
+        "pipeline": "m05.1",
+        "reranker": "BAAI/bge-reranker-base",
+        "embedding": "BAAI/bge-small-zh-v1.5"
+      },
+      "total_checks": 8
+    },
+    "V02": {
+      "items": [
+        {
+          "category": "mandatory",
+          "subject": "交付",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A2",
+              "span": [
+                0,
+                19
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B2",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "deviation",
+          "subject": "质保",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A3",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C4",
+              "span": [
+                0,
+                8
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "visibility",
+          "subject": "夜间值守",
+          "outcome": "no_evidence",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A4",
+              "span": [
+                0,
+                17
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "top_score",
+          "subject": "合同业绩",
+          "outcome": "deviation",
+          "gap": 1,
+          "evidence": [
+            {
+              "ref": "A5",
+              "span": [
+                0,
+                23
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B3",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B4",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B5",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "mandatory",
+          "subject": "投标人须提供现场培训服务。",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A6",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C7",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "交付期限一致性",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B2",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "项目编号一致性",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C1",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "text_quality",
+          "subject": "模板残留",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "C6",
+              "span": [
+                0,
+                7
+              ],
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "versions": {
+        "A": {
+          "id": "94b8d8e9-f3ed-4e5d-9ddb-c3c0da3a1a56",
+          "sha256": "95fd1a4e71c598cfd5d68e712b6e8d51569c99906e97b848fc606a6c7132b3dc"
+        },
+        "B": {
+          "id": "4c10355c-ab53-4a5f-8235-ff3b197ee27d",
+          "sha256": "4f50a23b03caa0ee60313e3637789a76a166767df4be0806091d532ceb5e1bf4"
+        },
+        "C": {
+          "id": "ae35b6e3-f91a-46cb-ba02-8d06ed7c1033",
+          "sha256": "cbce98bf95dbf642925a827be35d9986210f5f4d80336f52d8680c9a598ed6a6"
+        }
+      },
+      "seconds": 4.0636,
+      "id": "28a0b7f1-4a1c-408f-bc60-e8b360a25507",
+      "status": "completed",
+      "error_code": null,
+      "config": {
+        "llm": "qwen2.5:7b",
+        "rrf_k": 60,
+        "top_k": 5,
+        "pipeline": "m05.1",
+        "reranker": "BAAI/bge-reranker-base",
+        "embedding": "BAAI/bge-small-zh-v1.5"
+      },
+      "total_checks": 8
+    },
+    "V03": {
+      "items": [
+        {
+          "category": "mandatory",
+          "subject": "交付",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A2",
+              "span": [
+                0,
+                19
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B2",
+              "span": [
+                0,
+                14
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "deviation",
+          "subject": "质保",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A3",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C4",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "visibility",
+          "subject": "夜间值守",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A4",
+              "span": [
+                0,
+                17
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C5",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "top_score",
+          "subject": "合同业绩",
+          "outcome": "pass",
+          "gap": 0,
+          "evidence": [
+            {
+              "ref": "A5",
+              "span": [
+                0,
+                23
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B3",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B4",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B5",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B6",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "mandatory",
+          "subject": "授权书",
+          "outcome": "no_evidence",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A6",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "交付期限一致性",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B2",
+              "span": [
+                0,
+                14
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "项目编号一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "text_quality",
+          "subject": "文字规则扫描",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": []
+        }
+      ],
+      "versions": {
+        "A": {
+          "id": "c395c9fa-defc-496b-af5c-3e6e98b20670",
+          "sha256": "c07d0e7a76ab926be39b7a644455e6a1e8fe0309a15478977c73c042a5ee54e7"
+        },
+        "B": {
+          "id": "8caaf280-93b8-449f-952b-ee8bd6994e8a",
+          "sha256": "217a003eea20a6c6112d1c4dd738bf80ce079f44df3e64670aba6a874ff7d4ad"
+        },
+        "C": {
+          "id": "a1a9472b-7951-43bf-bbf8-a8e1845cfd89",
+          "sha256": "6944069446b566c067e6749c43c8bb1fb99083e2b4ce24d10b46df5e39d1efc4"
+        }
+      },
+      "seconds": 3.9277,
+      "id": "f512cad1-d056-4bc2-b4a3-1e215547e764",
+      "status": "completed",
+      "error_code": null,
+      "config": {
+        "llm": "qwen2.5:7b",
+        "rrf_k": 60,
+        "top_k": 5,
+        "pipeline": "m05.1",
+        "reranker": "BAAI/bge-reranker-base",
+        "embedding": "BAAI/bge-small-zh-v1.5"
+      },
+      "total_checks": 8
+    },
+    "V04": {
+      "items": [
+        {
+          "category": "mandatory",
+          "subject": "交付",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A2",
+              "span": [
+                0,
+                19
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B2",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "deviation",
+          "subject": "质保",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A3",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C4",
+              "span": [
+                0,
+                8
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "visibility",
+          "subject": "夜间值守",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A4",
+              "span": [
+                0,
+                17
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C5",
+              "span": [
+                0,
+                34
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "top_score",
+          "subject": "合同业绩",
+          "outcome": "deviation",
+          "gap": 2,
+          "evidence": [
+            {
+              "ref": "A5",
+              "span": [
+                0,
+                23
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B3",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "mandatory",
+          "subject": "投标人须提供现场培训服务。",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A6",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C7",
+              "span": [
+                0,
+                17
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "交付期限一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B2",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "项目编号一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "text_quality",
+          "subject": "重复字",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "C6",
+              "span": [
+                0,
+                6
+              ],
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "versions": {
+        "A": {
+          "id": "e0731c54-f49f-4f4d-b731-bfafeb868b7e",
+          "sha256": "0453704d7ea9701641b3f44c9822b1f2f0b392f7ed3d07ddfec0cd559be8518e"
+        },
+        "B": {
+          "id": "b1824ea0-a1d1-41e8-8f3d-e10b17b63a14",
+          "sha256": "ee3c47c291d08bb3052fe422f6663732ddc4389c20c4b2546e384e3485937d2e"
+        },
+        "C": {
+          "id": "434447a3-8fbb-4d86-b6f6-b051be559af4",
+          "sha256": "a5516cb1591c6788ecc8ea0ffebb85946847f6d4543494a61a1388626459193e"
+        }
+      },
+      "seconds": 4.5077,
+      "id": "f1edc713-2ca6-4760-bc3a-abcf926ea048",
+      "status": "completed",
+      "error_code": null,
+      "config": {
+        "llm": "qwen2.5:7b",
+        "rrf_k": 60,
+        "top_k": 5,
+        "pipeline": "m05.1",
+        "reranker": "BAAI/bge-reranker-base",
+        "embedding": "BAAI/bge-small-zh-v1.5"
+      },
+      "total_checks": 8
+    },
+    "V05": {
+      "items": [
+        {
+          "category": "mandatory",
+          "subject": "交付",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A2",
+              "span": [
+                0,
+                19
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B2",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "deviation",
+          "subject": "质保",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A3",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C4",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "visibility",
+          "subject": "夜间值守",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A4",
+              "span": [
+                0,
+                17
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C5",
+              "span": [
+                0,
+                18
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "top_score",
+          "subject": "合同业绩",
+          "outcome": "pass",
+          "gap": 0,
+          "evidence": [
+            {
+              "ref": "A5",
+              "span": [
+                0,
+                23
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B3",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B4",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B5",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B6",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "mandatory",
+          "subject": "授权书",
+          "outcome": "no_evidence",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A6",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "交付期限一致性",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B2",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "项目编号一致性",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C1",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "text_quality",
+          "subject": "模板残留",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "C6",
+              "span": [
+                0,
+                8
+              ],
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "versions": {
+        "A": {
+          "id": "ab125814-8f3d-4f1b-b338-3bc981417c25",
+          "sha256": "88de4f5100ed9fa1ad08741b730961625ec4fd9a6becdddb764aecaeb50e922e"
+        },
+        "B": {
+          "id": "b6153d76-c317-4f4d-b6bd-603995156b01",
+          "sha256": "119635ed9f9c290364e9433bf8bf949a9adc5e100251a6ed73109d3eff0e9cff"
+        },
+        "C": {
+          "id": "37243487-256a-4de2-adbb-e60d0de00c3e",
+          "sha256": "e2e3afb9dd54dbda299c3bafe31bc3b903deeb70997c5bbc9ee51a522f84eb54"
+        }
+      },
+      "seconds": 3.8789,
+      "id": "c0c51a76-6f75-426c-9ba7-191af3d4fb1c",
+      "status": "completed",
+      "error_code": null,
+      "config": {
+        "llm": "qwen2.5:7b",
+        "rrf_k": 60,
+        "top_k": 5,
+        "pipeline": "m05.1",
+        "reranker": "BAAI/bge-reranker-base",
+        "embedding": "BAAI/bge-small-zh-v1.5"
+      },
+      "total_checks": 8
+    },
+    "V06": {
+      "items": [
+        {
+          "category": "mandatory",
+          "subject": "交付",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A2",
+              "span": [
+                0,
+                19
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B2",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                18
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "deviation",
+          "subject": "质保",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A3",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C4",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "visibility",
+          "subject": "夜间值守",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A4",
+              "span": [
+                0,
+                17
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C5",
+              "span": [
+                0,
+                9
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "top_score",
+          "subject": "合同业绩",
+          "outcome": "deviation",
+          "gap": 1,
+          "evidence": [
+            {
+              "ref": "A5",
+              "span": [
+                0,
+                23
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B3",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B4",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "mandatory",
+          "subject": "投标人须提供现场培训服务。",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A6",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C7",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "交付期限一致性",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B2",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                18
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "项目编号一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "text_quality",
+          "subject": "疑似错字",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "C6",
+              "span": [
+                0,
+                8
+              ],
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "versions": {
+        "A": {
+          "id": "01891ed0-7ba4-48e5-aaf0-ec5623bbdf8e",
+          "sha256": "f5f58b286ce6938ae1a1bdbedec1f088ef84464a6cdab7ba9038966b1c38c918"
+        },
+        "B": {
+          "id": "5ab2413c-77d6-422b-926b-e87510447bb8",
+          "sha256": "16336ff082e227691ce48827f07accbcdff82b423095ba03d704eccc0afad299"
+        },
+        "C": {
+          "id": "0f9da0a2-8e94-48bb-bd8c-362e3c411b31",
+          "sha256": "fd7b552df739d9b9503dff996450462e328a7ae119766c69ac80b40cd26fb56d"
+        }
+      },
+      "seconds": 1.6743,
+      "id": "a9431a34-3df7-40c9-81c6-20fd39c30b04",
+      "status": "completed",
+      "error_code": null,
+      "config": {
+        "llm": "qwen2.5:7b",
+        "rrf_k": 60,
+        "top_k": 5,
+        "pipeline": "m05.1",
+        "reranker": "BAAI/bge-reranker-base",
+        "embedding": "BAAI/bge-small-zh-v1.5"
+      },
+      "total_checks": 8
+    },
+    "V07": {
+      "items": [
+        {
+          "category": "mandatory",
+          "subject": "交付",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A2",
+              "span": [
+                0,
+                19
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B2",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "deviation",
+          "subject": "质保",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A3",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C4",
+              "span": [
+                0,
+                8
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "visibility",
+          "subject": "夜间值守",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A4",
+              "span": [
+                0,
+                17
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C5",
+              "span": [
+                0,
+                25
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "top_score",
+          "subject": "合同业绩",
+          "outcome": "pass",
+          "gap": 0,
+          "evidence": [
+            {
+              "ref": "A5",
+              "span": [
+                0,
+                23
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B3",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B4",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B5",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "mandatory",
+          "subject": "授权书",
+          "outcome": "no_evidence",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A6",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "交付期限一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B2",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "项目编号一致性",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C1",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "text_quality",
+          "subject": "疑似错字",
+          "outcome": "deviation",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "C6",
+              "span": [
+                0,
+                5
+              ],
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "versions": {
+        "A": {
+          "id": "04ec436a-6cf5-4536-a72c-0547cd87d0be",
+          "sha256": "3f9b69114dbef3eba8b559919d32413f98ef02e13da128e49c48b67be2f56b5b"
+        },
+        "B": {
+          "id": "4d7ff157-d993-4e95-accb-953c44afecc0",
+          "sha256": "354741411e9a1461750918c0876386b095c2955d0a8d6d1466b14c65216b780f"
+        },
+        "C": {
+          "id": "decb9e0f-5971-4616-b1ca-a41471dbca39",
+          "sha256": "8e448811e243c4e55239b5216307bacc6725f75de316e85a34c850a433174e34"
+        }
+      },
+      "seconds": 3.715,
+      "id": "43e6cc71-55ef-4908-8be0-e50be4b2b3bd",
+      "status": "completed",
+      "error_code": null,
+      "config": {
+        "llm": "qwen2.5:7b",
+        "rrf_k": 60,
+        "top_k": 5,
+        "pipeline": "m05.1",
+        "reranker": "BAAI/bge-reranker-base",
+        "embedding": "BAAI/bge-small-zh-v1.5"
+      },
+      "total_checks": 8
+    },
+    "V08": {
+      "items": [
+        {
+          "category": "mandatory",
+          "subject": "交付",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A2",
+              "span": [
+                0,
+                19
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B2",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "deviation",
+          "subject": "质保",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A3",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C4",
+              "span": [
+                0,
+                8
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "visibility",
+          "subject": "夜间值守",
+          "outcome": "no_evidence",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A4",
+              "span": [
+                0,
+                17
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "top_score",
+          "subject": "合同业绩",
+          "outcome": "deviation",
+          "gap": 1,
+          "evidence": [
+            {
+              "ref": "A5",
+              "span": [
+                0,
+                23
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B3",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            },
+            {
+              "ref": "B4",
+              "span": [
+                0,
+                10
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "mandatory",
+          "subject": "投标人须提供现场培训服务。",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "A6",
+              "span": [
+                0,
+                13
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C7",
+              "span": [
+                0,
+                12
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "交付期限一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B2",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C3",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "consistency",
+          "subject": "项目编号一致性",
+          "outcome": "pass",
+          "gap": null,
+          "evidence": [
+            {
+              "ref": "B1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            },
+            {
+              "ref": "C1",
+              "span": [
+                0,
+                11
+              ],
+              "valid": true
+            }
+          ]
+        },
+        {
+          "category": "text_quality",
+          "subject": "文字规则扫描",
+          "outcome": "needs_review",
+          "gap": null,
+          "evidence": []
+        }
+      ],
+      "versions": {
+        "A": {
+          "id": "f92bb416-e89d-406e-9395-b1480abffdbc",
+          "sha256": "48c3ee8e74cd3de0a135710f8b45a047ec0be56ddb2a4c7db2193bb44971dbbe"
+        },
+        "B": {
+          "id": "31d5a4da-0539-4690-b146-2a045365bd19",
+          "sha256": "259e738a0c4226cd57b85cbfc5e6586b69cb5343f3491ceb03df71b8fc4ac802"
+        },
+        "C": {
+          "id": "75951a59-1121-4be1-b00c-34d469124f53",
+          "sha256": "92f3149a001f04e57b2c9b16ea00898318a4abc0acaf7381fcc860a4393a7522"
+        }
+      },
+      "seconds": 3.7623,
+      "id": "87d1ccb1-a7e8-4d09-b6b4-5ca2ddf2c63e",
+      "status": "completed",
+      "error_code": null,
+      "config": {
+        "llm": "qwen2.5:7b",
+        "rrf_k": 60,
+        "top_k": 5,
+        "pipeline": "m05.1",
+        "reranker": "BAAI/bge-reranker-base",
+        "embedding": "BAAI/bge-small-zh-v1.5"
+      },
+      "total_checks": 8
+    }
+  },
+  "end": "2026-12-28T10:04:04.593612+08:00"
+}

@@ -1,0 +1,67 @@
+﻿case,category,subject,expected,before,after,expected_refs,before_refs,after_refs,before_seconds,after_seconds
+V01,mandatory,交付,pass,pass,pass,A2 B2 C3,A2 B2 C3,A2 B2 C3,57.8283,22.0753
+V01,deviation,质保,pass,pass,pass,A3 C4,A3 C4,A3 C4,57.8283,22.0753
+V01,visibility,夜间值守,pass,pass,pass,A4 C5,A4 C5,A4 C5,57.8283,22.0753
+V01,top_score,合同业绩,pass,pass,pass,A5 B3 B4 B5,A5 B3 B4 B5,A5 B3 B4 B5,57.8283,22.0753
+V01,consistency,交付期限一致性,pass,pass,pass,B2 C3,B2 C3,B2 C3,57.8283,22.0753
+V01,consistency,项目编号一致性,pass,pass,pass,B1 C1,B1 C1,B1 C1,57.8283,22.0753
+V01,text_quality,疑似错字,deviation,deviation,deviation,C6,C6,C6,57.8283,22.0753
+V01,mandatory,授权书,no_evidence,no_evidence,no_evidence,A6,A6,A6,57.8283,22.0753
+V02,mandatory,交付,deviation,deviation,deviation,A2 B2 C3,A2 B2 C3,A2 B2 C3,3.2982,4.0636
+V02,deviation,质保,deviation,deviation,deviation,A3 C4,A3 C4,A3 C4,3.2982,4.0636
+V02,visibility,夜间值守,no_evidence,no_evidence,no_evidence,A4,A4,A4,3.2982,4.0636
+V02,top_score,合同业绩,deviation,deviation,deviation,A5 B3 B4 B5,A5 B3 B4 B5,A5 B3 B4 B5,3.2982,4.0636
+V02,consistency,交付期限一致性,deviation,deviation,deviation,B2 C3,B2 C3,B2 C3,3.2982,4.0636
+V02,consistency,项目编号一致性,deviation,deviation,deviation,B1 C1,B1 C1,B1 C1,3.2982,4.0636
+V02,text_quality,模板残留,deviation,deviation,deviation,C6,C6,C6,3.2982,4.0636
+V02,mandatory,投标人须提供现场培训服务。,pass,pass,pass,A6 C7,A6 C7,A6 C7,3.2982,4.0636
+V03,mandatory,交付,needs_review,needs_review,needs_review,A2 B2 C3,A2 B2 C3,A2 B2 C3,3.2044,3.9277
+V03,deviation,质保,needs_review,needs_review,needs_review,A3 C4,A3 C4,A3 C4,3.2044,3.9277
+V03,visibility,夜间值守,needs_review,needs_review,needs_review,A4 C5,A4 C5,A4 C5,3.2044,3.9277
+V03,top_score,合同业绩,pass,pass,pass,A5 B3 B4 B5 B6,A5 B3 B4 B5 B6,A5 B3 B4 B5 B6,3.2044,3.9277
+V03,consistency,交付期限一致性,needs_review,needs_review,needs_review,B2 C3,B2 C3,B2 C3,3.2044,3.9277
+V03,consistency,项目编号一致性,pass,pass,pass,B1 C1,B1 C1,B1 C1,3.2044,3.9277
+V03,text_quality,文字规则扫描,needs_review,missing,needs_review,,,,3.2044,3.9277
+V03,mandatory,授权书,no_evidence,no_evidence,no_evidence,A6,A6,A6,3.2044,3.9277
+V03,text_quality,重复字,extra,deviation,,,C6,,3.2044,
+V04,mandatory,交付,deviation,deviation,deviation,A2 B2 C3,A2 B2 C3,A2 B2 C3,3.8408,4.5077
+V04,deviation,质保,pass,pass,pass,A3 C4,A3 C4,A3 C4,3.8408,4.5077
+V04,visibility,夜间值守,pass,pass,pass,A4 C5,A4 C5,A4 C5,3.8408,4.5077
+V04,top_score,合同业绩,deviation,deviation,deviation,A5 B3,A5 B3,A5 B3,3.8408,4.5077
+V04,consistency,交付期限一致性,pass,pass,pass,B2 C3,B2 C3,B2 C3,3.8408,4.5077
+V04,consistency,项目编号一致性,pass,pass,pass,B1 C1,B1 C1,B1 C1,3.8408,4.5077
+V04,text_quality,重复字,deviation,deviation,deviation,C6,C6,C6,3.8408,4.5077
+V04,mandatory,投标人须提供现场培训服务。,needs_review,needs_review,needs_review,A6 C7,A6 C7,A6 C7,3.8408,4.5077
+V05,mandatory,交付,needs_review,needs_review,needs_review,A2 B2 C3,A2 B2 C3,A2 B2 C3,3.451,3.8789
+V05,deviation,质保,deviation,deviation,deviation,A3 C4,A3 C4,A3 C4,3.451,3.8789
+V05,visibility,夜间值守,needs_review,needs_review,needs_review,A4 C5,A4 C5,A4 C5,3.451,3.8789
+V05,top_score,合同业绩,pass,pass,pass,A5 B3 B4 B5 B6,A5 B3 B4 B5 B6,A5 B3 B4 B5 B6,3.451,3.8789
+V05,consistency,交付期限一致性,needs_review,needs_review,needs_review,B2 C3,B2 C3,B2 C3,3.451,3.8789
+V05,consistency,项目编号一致性,deviation,deviation,deviation,B1 C1,B1 C1,B1 C1,3.451,3.8789
+V05,text_quality,模板残留,deviation,deviation,deviation,C6,C6,C6,3.451,3.8789
+V05,mandatory,授权书,no_evidence,no_evidence,no_evidence,A6,A6,A6,3.451,3.8789
+V06,mandatory,交付,needs_review,needs_review,needs_review,A2 B2 C3,A2 B2 C3,A2 B2 C3,4.6229,1.6743
+V06,deviation,质保,pass,pass,pass,A3 C4,A3 C4,A3 C4,4.6229,1.6743
+V06,visibility,夜间值守,needs_review,needs_review,needs_review,A4 C5,A4 C5,A4 C5,4.6229,1.6743
+V06,top_score,合同业绩,deviation,deviation,deviation,A5 B3 B4,A5 B3 B4,A5 B3 B4,4.6229,1.6743
+V06,consistency,交付期限一致性,needs_review,needs_review,needs_review,B2 C3,B2 C3,B2 C3,4.6229,1.6743
+V06,consistency,项目编号一致性,pass,pass,pass,B1 C1,B1 C1,B1 C1,4.6229,1.6743
+V06,text_quality,疑似错字,deviation,missing,deviation,C6,,C6,4.6229,1.6743
+V06,mandatory,投标人须提供现场培训服务。,deviation,no_evidence,deviation,A6 C7,A6,A6 C7,4.6229,1.6743
+V06,text_quality,文字规则扫描,extra,needs_review,,,,,4.6229,
+V07,mandatory,交付,pass,pass,pass,A2 B2 C3,A2 B2 C3,A2 B2 C3,3.9292,3.715
+V07,deviation,质保,deviation,needs_review,deviation,A3 C4,A3 C4,A3 C4,3.9292,3.715
+V07,visibility,夜间值守,pass,pass,pass,A4 C5,A4 C5,A4 C5,3.9292,3.715
+V07,top_score,合同业绩,pass,pass,pass,A5 B3 B4 B5,A5 B3 B4 B5,A5 B3 B4 B5,3.9292,3.715
+V07,consistency,交付期限一致性,pass,pass,pass,B2 C3,B2 C3,B2 C3,3.9292,3.715
+V07,consistency,项目编号一致性,deviation,deviation,deviation,B1 C1,B1 C1,B1 C1,3.9292,3.715
+V07,text_quality,疑似错字,deviation,deviation,deviation,C6,C6,C6,3.9292,3.715
+V07,mandatory,授权书,no_evidence,no_evidence,no_evidence,A6,A6,A6,3.9292,3.715
+V08,mandatory,交付,pass,pass,pass,A2 B2 C3,A2 B2 C3,A2 B2 C3,3.847,3.7623
+V08,deviation,质保,pass,pass,pass,A3 C4,A3 C4,A3 C4,3.847,3.7623
+V08,visibility,夜间值守,no_evidence,no_evidence,no_evidence,A4,A4,A4,3.847,3.7623
+V08,top_score,合同业绩,deviation,deviation,deviation,A5 B3 B4,A5 B3 B4,A5 B3 B4,3.847,3.7623
+V08,consistency,交付期限一致性,pass,pass,pass,B2 C3,B2 C3,B2 C3,3.847,3.7623
+V08,consistency,项目编号一致性,pass,pass,pass,B1 C1,B1 C1,B1 C1,3.847,3.7623
+V08,text_quality,文字规则扫描,needs_review,needs_review,needs_review,,,,3.847,3.7623
+V08,mandatory,投标人须提供现场培训服务。,pass,pass,pass,A6 C7,A6 C7,A6 C7,3.847,3.7623

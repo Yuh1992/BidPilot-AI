@@ -1,0 +1,10 @@
+\set ON_ERROR_STOP on
+\getenv app_password BIDPILOT_APP_PASSWORD
+BEGIN;
+CREATE EXTENSION IF NOT EXISTS vector;
+CREATE ROLE bidpilot_app LOGIN PASSWORD :'app_password'
+    NOSUPERUSER NOCREATEDB NOCREATEROLE;
+GRANT CONNECT ON DATABASE bidpilot TO bidpilot_app;
+CREATE SCHEMA app AUTHORIZATION bidpilot_app;
+ALTER ROLE bidpilot_app IN DATABASE bidpilot SET search_path TO app, public;
+COMMIT;
